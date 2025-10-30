@@ -1,0 +1,12 @@
+{
+  "volume": 1,
+  "issue": 1,
+  "title": "Faith and Reason",
+  "date": "2024-09-15",
+  "coverImage": "/images/covers/vol1-issue1.jpg",
+  "theme": "Exploring the intersection of faith and rational thought in contemporary theological discourse",
+  "articles": [
+    "2024/divine-grace",
+    "2024/aquinas-modern-world"
+  ]
+}

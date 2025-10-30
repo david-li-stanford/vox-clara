@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Inter, system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: Lora, serif;
+  }
+  
+  body {
+    color: theme('colors.text-dark');
+    background-color: theme('colors.off-white');
+    line-height: 1.7;
+  }
+}
+
+@layer components {
+  .prose {
+    @apply max-w-none text-text-dark;
+  }
+  
+  .prose h1 {
+    @apply text-3xl font-serif font-semibold mb-6 text-charcoal;
+  }
+  
+  .prose h2 {
+    @apply text-2xl font-serif font-medium mb-4 text-charcoal;
+  }
+  
+  .prose h3 {
+    @apply text-xl font-serif font-medium mb-3 text-charcoal;
+  }
+  
+  .prose p {
+    @apply mb-4 leading-relaxed;
+  }
+  
+  .prose a {
+    @apply text-sage hover:text-charcoal transition-colors underline;
+  }
+  
+  .prose blockquote {
+    @apply border-l-4 border-sage pl-6 italic text-lg text-charcoal;
+  }
+  
+  .prose ul, .prose ol {
+    @apply mb-4 pl-6;
+  }
+  
+  .prose li {
+    @apply mb-2;
+  }
+}
